@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="256" cy="256" r="240" stroke="white" stroke-width="14" fill="none"/>
+  <circle cx="256" cy="256" r="200" stroke="gray" stroke-width="4" fill="none"/>
+  <line x1="256" y1="20" x2="256" y2="70" stroke="red" stroke-width="6"/>
+  <line x1="256" y1="442" x2="256" y2="492" stroke="white" stroke-width="6"/>
+  <line x1="20" y1="256" x2="70" y2="256" stroke="white" stroke-width="6"/>
+  <line x1="442" y1="256" x2="492" y2="256" stroke="white" stroke-width="6"/>
+
+  <text x="256" y="60" font-size="42" fill="white" text-anchor="middle">N</text>
+  <text x="256" y="482" font-size="42" fill="white" text-anchor="middle">S</text>
+  <text x="60" y="266" font-size="42" fill="white" text-anchor="middle">W</text>
+  <text x="452" y="266" font-size="42" fill="white" text-anchor="middle">E</text>
+</svg>
